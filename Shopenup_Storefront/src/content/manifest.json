@@ -1,0 +1,122 @@
+[
+  {
+    "route": "/",
+    "htmlFile": "index.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "index-two",
+    "htmlFile": "index-two.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "about-us",
+    "htmlFile": "about-us.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "account-login",
+    "htmlFile": "account-login.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "blog-details",
+    "htmlFile": "blog-details.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "blog-left-sidebar",
+    "htmlFile": "blog-left-sidebar.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "blog-right-sidebar",
+    "htmlFile": "blog-right-sidebar.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "blog",
+    "htmlFile": "blog.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "contact",
+    "htmlFile": "contact.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "faq",
+    "htmlFile": "faq.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "my-account",
+    "htmlFile": "my-account.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "page-not-found",
+    "htmlFile": "page-not-found.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-cart",
+    "htmlFile": "product-cart.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-checkout",
+    "htmlFile": "product-checkout.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-compare",
+    "htmlFile": "product-compare.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-details-affiliate",
+    "htmlFile": "product-details-affiliate.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-details-group",
+    "htmlFile": "product-details-group.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-details-normal",
+    "htmlFile": "product-details-normal.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-details",
+    "htmlFile": "product-details.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-four-columns",
+    "htmlFile": "product-four-columns.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-left-sidebar",
+    "htmlFile": "product-left-sidebar.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-right-sidebar",
+    "htmlFile": "product-right-sidebar.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product-wishlist",
+    "htmlFile": "product-wishlist.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  },
+  {
+    "route": "product",
+    "htmlFile": "product.html",
+    "title": "Brancy - Cosmetic & Beauty Salon Website Template"
+  }
+]
